@@ -1,0 +1,54 @@
+{
+  "products": [
+    {
+      "id": "capcut",
+      "name": "Capcut Pro",
+      "price": 5000,
+      "description": "Capcut Pro Subscription for 1 Month",
+      "content": "https://example.com/capcut-link"
+    },
+    {
+      "id": "ai_sub",
+      "name": "AI Subscription",
+      "price": 10000,
+      "description": "Premium AI Tools Access",
+      "content": "Your AI Account: user/pass"
+    },
+    {
+      "id": "ebook",
+      "name": "Ebook PDF",
+      "price": 3000,
+      "description": "Digital Marketing Guide PDF",
+      "content": "https://example.com/ebook-download"
+    },
+    {
+      "id": "vpn",
+      "name": "VPN Premium",
+      "price": 4000,
+      "description": "High Speed VPN for 1 Month",
+      "content": "VPN Config: xxxxxxxx"
+    }
+  ],
+  "users": [
+    {
+      "id": 5526032132,
+      "username": "Diarystudio9",
+      "banned": false,
+      "pending_buy": null
+    }
+  ],
+  "orders": [
+    {
+      "id": "1774433696920",
+      "userId": 5526032132,
+      "productId": "capcut",
+      "status": "approved",
+      "timestamp": "2026-03-25T10:14:56.920Z"
+    }
+  ],
+  "settings": {
+    "kpay_number": "09793101410",
+    "wave_number": "09976216414",
+    "payment_name": "kyawchitkoko"
+  }
+}
